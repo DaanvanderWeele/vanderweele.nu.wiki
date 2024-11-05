@@ -1,4 +1,4 @@
 Welcome to the vanderweele.nu wiki!
 
 
-![Alt](images/Roadmap.drawio.png)
+<img src="https://raw.githubusercontent.com/DaanvanderWeele/vanderweele.nu/main/Roadmap.drawio.png"/>
